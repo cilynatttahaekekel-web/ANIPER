@@ -1,39 +1,27 @@
 # ANIPER
 
-**Your Personal Anime Universe**
+### Your Personal Anime Universe
 
-ANIPER is an anime-inspired digital experience built to bring interactive entertainment and personal expression together in one accessible place. It is designed for anime fans who value a polished interface, intuitive interactions, and an experience that can grow over time.
+ANIPER is an anime-inspired interactive experience created for fans who enjoy engaging with the worlds and culture of anime through a modern digital interface.
 
-## About the Project
+Built with an emphasis on thoughtful presentation, accessible interaction, and personal expression, ANIPER aims to make every visit feel intuitive, enjoyable, and worth returning to.
 
-This repository contains a web-based ANIPER experience prepared for preview and continued development. The project emphasizes usability, responsive presentation, and an engaging environment across mobile and desktop screens.
+## Our Vision
 
-## Experience Highlights
+To create a welcoming digital space where anime fans can explore interactive experiences, express their preferences, and enjoy a growing collection of fan-focused features.
 
-- **Interactive entertainment** — an engaging anime-themed experience built around user interaction.
-- **Personalization** — options that let users shape parts of their in-app experience.
-- **Progress and rewards** — features that support ongoing participation and a sense of progression.
-- **Responsive interface** — designed for touchscreens and smaller displays, while remaining usable on desktop.
-- **Continuous development** — the project is intended to evolve through refinements and future additions.
+## Experience Principles
 
-## Getting Started
+- **Designed for engagement** — interactions are at the heart of the experience.
+- **Personal by nature** — user-focused touches help make the experience feel individual.
+- **Clear and approachable** — a considered interface keeps the experience easy to navigate.
+- **Made for mobile and desktop** — responsive presentation supports different screen sizes.
+- **Always evolving** — ANIPER is a continuing project, shaped through ongoing refinement.
 
-1. Download or clone this repository.
-2. Open `index.html` in a modern web browser.
-3. For the best experience, use an up-to-date browser and an internet connection where online resources are required.
+## Project Status
 
-## Publishing with GitHub Pages
+ANIPER is under active development. This repository represents a work-in-progress web experience; availability and behavior may change as the project evolves. Features that require online services or additional infrastructure may not yet be available.
 
-1. Open the repository on GitHub.
-2. Go to **Settings → Pages**.
-3. Under **Build and deployment**, select **Deploy from a branch**.
-4. Choose the `main` branch and the `/ (root)` folder.
-5. Save your settings and wait for GitHub Pages to publish the site.
+## Acknowledgement
 
-## Development Status
-
-ANIPER is an evolving project. This repository provides a web preview build; it should not be interpreted as a release of every planned capability. Online multiplayer, matchmaking, and room-based play require additional server-side development and are not available in this build.
-
-## Project Note
-
-ANIPER is an independent fan-oriented project and is not affiliated with, endorsed by, or an official product of any anime studio, publisher, or rights holder. Third-party names and intellectual property belong to their respective owners.
+ANIPER is an independent fan-oriented project and is not affiliated with, endorsed by, or an official product of any anime studio, publisher, or rights holder. All third-party names and intellectual property remain the property of their respective owners.
